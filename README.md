@@ -35,9 +35,13 @@
 
 <img width="337" height="722" alt="image" src="https://github.com/user-attachments/assets/a24b9c68-d168-4602-b5bb-2ce0b70fac14" />
 
+### Сортировка вставками
+
+<img width="690" height="808" alt="image" src="https://github.com/user-attachments/assets/a2b8f818-ac96-41e0-af3f-abc8383d3ff3" />
+
+
 # Код
 
-## Код программы
 
 ```c
 #define _CRT_SECURE_NO_WARNINGS
@@ -304,8 +308,4 @@ int experiment(void)
     return 0;
 }
 ```
-
-### Сортировка вставками
-
-<img width="690" height="808" alt="image" src="https://github.com/user-attachments/assets/a2b8f818-ac96-41e0-af3f-abc8383d3ff3" />
 
